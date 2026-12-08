@@ -49,4 +49,4 @@ Adicionales para Aprobación
 | :------- | :------ |
 | Listados |         |
 | CUU/Epic |         |
-| Otros    |         |
+| Otros    | 1. Log de errores diferenciado por backend y frontend. Se registran tanto en base de datos como en archivo físico.|
