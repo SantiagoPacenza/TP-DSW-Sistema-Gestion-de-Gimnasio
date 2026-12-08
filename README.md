@@ -47,6 +47,6 @@ Adicionales para Aprobación
 
 | Req      | Detalle |
 | :------- | :------ |
-| Listados |         |
-| CUU/Epic |         |
+| Listados | 1. Listado de usuarios filtrado por rol, muestra id, rol, nombre, apellido, nombre de usuario, fecha nacimiento, (telefono), cantidad de cuotas que adeuda o estado final de la membresía.<br>2. Listado de ejercicios filtrados por categoría de ejercicios, muestra id, nombre, categoría y descripción.|
+| CUU/Epic | 1. Creación de clases de una disciplina para ser dictadas en el gimnasio.<br>2. Inscripción a una clase de una disciplina.|
 | Otros    | 1. Log de errores diferenciado por backend y frontend. Se registran tanto en base de datos como en archivo físico.|
