@@ -10,8 +10,16 @@
 
 ### Repositorios
 
-- [frontend app](https://github.com/german-a-rodriguez/TP-DSW-Frontend)
-- [backend app](https://github.com/SantiagoPacenza/TP-DSW-Backend)
+- [Repositorio de frontend en GitHub](https://github.com/german-a-rodriguez/TP-DSW-Frontend)
+- [Repositorio de backend en GitHub](https://github.com/SantiagoPacenza/TP-DSW-Backend)
+
+### Sistema desplegado
+
+- [Front desplegado con Vercel](https://dswtpfrontend.vercel.app)
+- [Backend desplegado con Render]
+- [Base de datos MySQL desplegada con TiDB Cloud]
+
+- Observación: la primera vez que el front se comunique con el backend, el sistema tardará entre 30 y 50 segundos en responder dado que Render (servicio que aloja el backend) mantiene el backend inactivo por estar utilizando una cuenta free.
 
 ## Tema
 
