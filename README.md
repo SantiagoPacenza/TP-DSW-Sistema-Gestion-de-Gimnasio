@@ -16,10 +16,11 @@
 ### Sistema desplegado
 
 - [Front desplegado con Vercel](https://dswtpfrontend.vercel.app)
-- [Backend desplegado con Render]
+- [Backend desplegado con Render](https://tp-dsw-backend-h9vm.onrender.com)
+- [Backend desplegado con Render: Health check](https://tp-dsw-backend-h9vm.onrender.com/health)
 - [Base de datos MySQL desplegada con TiDB Cloud]
 
-- Observación: la primera vez que el front se comunique con el backend, el sistema tardará entre 30 y 50 segundos en responder dado que Render (servicio que aloja el backend) mantiene el backend inactivo por estar utilizando una cuenta free.
+- Observación importante: la primera vez que el front se comunique con el backend, el sistema tardará entre 30 y 50 segundos en responder dado que Render (servicio que aloja el backend) mantiene el backend inactivo por estar utilizando una cuenta free.
 
 ### Documentación y video
 
