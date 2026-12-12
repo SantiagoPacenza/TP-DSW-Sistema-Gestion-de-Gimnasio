@@ -21,6 +21,11 @@
 
 - Observación: la primera vez que el front se comunique con el backend, el sistema tardará entre 30 y 50 segundos en responder dado que Render (servicio que aloja el backend) mantiene el backend inactivo por estar utilizando una cuenta free.
 
+### Documentación y video
+
+- [Documentación - Datos de prueba](https://drive.google.com/file/d/1Ycs9ofzNDmRh52Fe36v80xkU0q9HA7rI/view)
+- [Video de muestra](https://drive.google.com/file/d/1XX4gar0GBjwfnPZdXFgV6l1ROde9tppk/view?t=0)
+
 ## Tema
 
 Sistema de Gestión de gimnasio
